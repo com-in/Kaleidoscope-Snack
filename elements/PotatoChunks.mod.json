@@ -30,7 +30,10 @@
     "damageVsEntity": 4.0,
     "attackSpeed": 1.2,
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "Hunger +2 | Saturation +0.4",
+        "Raw: 20% chance of Poison I (4s) and Nausea (6s)"
+      ]
     },
     "glowCondition": {
       "fixedValue": false
@@ -48,10 +51,10 @@
     "projectileDisableAmmoCheck": false,
     "isFood": true,
     "nutritionalValue": 2,
-    "saturation": 0.3,
+    "saturation": 0.1,
     "eatResultItem": "",
     "isMeat": false,
-    "isAlwaysEdible": true,
+    "isAlwaysEdible": false,
     "animation": "eat",
     "isMusicDisc": false,
     "musicDiscMusic": "",

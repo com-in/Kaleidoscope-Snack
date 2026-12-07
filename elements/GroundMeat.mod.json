@@ -30,7 +30,10 @@
     "damageVsEntity": 4.0,
     "attackSpeed": 1.2,
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "Hunger +2 | Saturation +0.4",
+        "Raw: 30% chance of Hunger I (20s)"
+      ]
     },
     "glowCondition": {
       "fixedValue": false
@@ -47,10 +50,10 @@
     "projectileDisableAmmoCheck": false,
     "isFood": true,
     "nutritionalValue": 2,
-    "saturation": 0.3,
+    "saturation": 0.1,
     "eatResultItem": "",
     "isMeat": true,
-    "isAlwaysEdible": true,
+    "isAlwaysEdible": false,
     "animation": "eat",
     "isMusicDisc": false,
     "musicDiscMusic": "",
@@ -58,6 +61,7 @@
     "musicDiscLengthInTicks": 100,
     "musicDiscAnalogOutput": 0,
     "providedBannerPatterns": [],
-    "attributeModifiers": []
+    "attributeModifiers": [],
+    "onFinishUsingItem": "RawFoodRisk"
   }
 }

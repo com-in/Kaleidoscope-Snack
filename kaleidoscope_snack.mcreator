@@ -219,6 +219,171 @@
         ]
       },
       "path": "~/Item"
+    },
+    {
+      "name": "PancakeMeal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pancake_meal",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/kaleidoscopesnack/procedures/PancakeMealProcedure.java"
+        ]
+      },
+      "path": "~/Procedure"
+    },
+    {
+      "name": "SquidMeal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "squid_meal",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/kaleidoscopesnack/procedures/SquidMealProcedure.java"
+        ]
+      },
+      "path": "~/Procedure"
+    },
+    {
+      "name": "PotstickersMeal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "potstickers_meal",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/kaleidoscopesnack/procedures/PotstickersMealProcedure.java"
+        ]
+      },
+      "path": "~/Procedure"
+    },
+    {
+      "name": "SausageMeal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sausage_meal",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/kaleidoscopesnack/procedures/SausageMealProcedure.java"
+        ]
+      },
+      "path": "~/Procedure"
+    },
+    {
+      "name": "SpicyPotatoMeal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spicy_potato_meal",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/kaleidoscopesnack/procedures/SpicyPotatoMealProcedure.java"
+        ]
+      },
+      "path": "~/Procedure"
+    },
+    {
+      "name": "PorkBellyMeal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pork_belly_meal",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/kaleidoscopesnack/procedures/PorkBellyMealProcedure.java"
+        ]
+      },
+      "path": "~/Procedure"
+    },
+    {
+      "name": "NoodlesMeal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "noodles_meal",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/kaleidoscopesnack/procedures/NoodlesMealProcedure.java"
+        ]
+      },
+      "path": "~/Procedure"
+    },
+    {
+      "name": "RawFoodRisk",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "raw_food_risk",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/kaleidoscopesnack/procedures/RawFoodRiskProcedure.java"
+        ]
+      },
+      "path": "~/Procedure"
+    },
+    {
+      "name": "Oily",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "oily",
+      "metadata": {
+        "files": [
+          "src/main/java/kaleidoscopesnack/potion/OilyMobEffect.java"
+        ]
+      },
+      "path": "~/Effect"
     }
   ],
   "variable_elements": [],
@@ -260,7 +425,30 @@
       "item.kaleidoscope_snack.potato_chunks": "Potato Chunks",
       "item.kaleidoscope_snack.spicy_crinkle_cut_fries": "Spicy Crinkle Cut Fries",
       "item.kaleidoscope_snack.crispy_pork_belly": "Crispy Pork Belly",
-      "item.kaleidoscope_snack.grilled_cold_noodles": "Grilled Cold Noodles"
+      "item.kaleidoscope_snack.grilled_cold_noodles": "Grilled Cold Noodles",
+      "item.kaleidoscope_snack.pancake.description_0": "Hunger +8 | Saturation +11.2",
+      "item.kaleidoscope_snack.pancake.description_1": "On eaten: Warmth (60s, heal slowly near heat sources)",
+      "item.kaleidoscope_snack.grilled_squid.description_0": "Hunger +6 | Saturation +7.2",
+      "item.kaleidoscope_snack.grilled_squid.description_1": "On eaten: Water Breathing (45s)",
+      "item.kaleidoscope_snack.potstickers.description_0": "Hunger +8 | Saturation +11.2",
+      "item.kaleidoscope_snack.potstickers.description_1": "On eaten: Warmth (45s, heal slowly near heat sources)",
+      "item.kaleidoscope_snack.cooked_sausage.description_0": "Hunger +6 | Saturation +7.2",
+      "item.kaleidoscope_snack.cooked_sausage.description_1": "On eaten: Vigor (45s, sprinting does not consume hunger)",
+      "item.kaleidoscope_snack.spicy_crinkle_cut_fries.description_0": "Hunger +6 | Saturation +6",
+      "item.kaleidoscope_snack.spicy_crinkle_cut_fries.description_1": "On eaten: Warmth (45s); Oily I (20s, -10% movement speed)",
+      "item.kaleidoscope_snack.crispy_pork_belly.description_0": "Hunger +8 | Saturation +12.8",
+      "item.kaleidoscope_snack.crispy_pork_belly.description_1": "On eaten: Strength I (20s); Oily I (20s, -10% movement speed)",
+      "item.kaleidoscope_snack.grilled_cold_noodles.description_0": "Hunger +7 | Saturation +8.4",
+      "item.kaleidoscope_snack.grilled_cold_noodles.description_1": "On eaten: Satiated Shield (30s, damage consumes hunger first)",
+      "item.kaleidoscope_snack.raw_squid.description_0": "Hunger +3 | Saturation +1.2",
+      "item.kaleidoscope_snack.raw_squid.description_1": "Raw: 30% chance of Hunger I (20s)",
+      "item.kaleidoscope_snack.ground_meat.description_0": "Hunger +2 | Saturation +0.4",
+      "item.kaleidoscope_snack.ground_meat.description_1": "Raw: 30% chance of Hunger I (20s)",
+      "item.kaleidoscope_snack.sausage.description_0": "Hunger +3 | Saturation +1.2",
+      "item.kaleidoscope_snack.sausage.description_1": "Raw: 30% chance of Hunger I (20s)",
+      "item.kaleidoscope_snack.potato_chunks.description_0": "Hunger +2 | Saturation +0.4",
+      "item.kaleidoscope_snack.potato_chunks.description_1": "Raw: 20% chance of Poison I (4s) and Nausea (6s)",
+      "effect.kaleidoscope_snack.oily": "Oily"
     },
     "zh_cn": {
       "item_group.kaleidoscope_snack.kaleidoscope_snack": "森罗物语：小吃",
@@ -275,16 +463,40 @@
       "item.kaleidoscope_snack.potato_chunks": "土豆块",
       "item.kaleidoscope_snack.spicy_crinkle_cut_fries": "狼牙土豆",
       "item.kaleidoscope_snack.crispy_pork_belly": "脆皮五花肉",
-      "item.kaleidoscope_snack.grilled_cold_noodles": "烤冷面"
+      "item.kaleidoscope_snack.grilled_cold_noodles": "烤冷面",
+      "item.kaleidoscope_snack.pancake.description_0": "饥饿值 +8 | 饱和度 +11.2",
+      "item.kaleidoscope_snack.pancake.description_1": "食用：温暖（60秒，靠近热源缓慢回血）",
+      "item.kaleidoscope_snack.grilled_squid.description_0": "饥饿值 +6 | 饱和度 +7.2",
+      "item.kaleidoscope_snack.grilled_squid.description_1": "食用：水下呼吸（45秒）",
+      "item.kaleidoscope_snack.potstickers.description_0": "饥饿值 +8 | 饱和度 +11.2",
+      "item.kaleidoscope_snack.potstickers.description_1": "食用：温暖（45秒，靠近热源缓慢回血）",
+      "item.kaleidoscope_snack.cooked_sausage.description_0": "饥饿值 +6 | 饱和度 +7.2",
+      "item.kaleidoscope_snack.cooked_sausage.description_1": "食用：活力（45秒，奔跑不消耗饥饿值）",
+      "item.kaleidoscope_snack.spicy_crinkle_cut_fries.description_0": "饥饿值 +6 | 饱和度 +6",
+      "item.kaleidoscope_snack.spicy_crinkle_cut_fries.description_1": "食用：温暖（45秒）；油汪汪 I（20秒，移速-10%）",
+      "item.kaleidoscope_snack.crispy_pork_belly.description_0": "饥饿值 +8 | 饱和度 +12.8",
+      "item.kaleidoscope_snack.crispy_pork_belly.description_1": "食用：力量 I（20秒）；油汪汪 I（20秒，移速-10%）",
+      "item.kaleidoscope_snack.grilled_cold_noodles.description_0": "饥饿值 +7 | 饱和度 +8.4",
+      "item.kaleidoscope_snack.grilled_cold_noodles.description_1": "食用：饱腹代偿（30秒，受伤优先消耗饥饿值）",
+      "item.kaleidoscope_snack.raw_squid.description_0": "饥饿值 +3 | 饱和度 +1.2",
+      "item.kaleidoscope_snack.raw_squid.description_1": "生食：30%概率饥饿 I（20秒）",
+      "item.kaleidoscope_snack.ground_meat.description_0": "饥饿值 +2 | 饱和度 +0.4",
+      "item.kaleidoscope_snack.ground_meat.description_1": "生食：30%概率饥饿 I（20秒）",
+      "item.kaleidoscope_snack.sausage.description_0": "饥饿值 +3 | 饱和度 +1.2",
+      "item.kaleidoscope_snack.sausage.description_1": "生食：30%概率饥饿 I（20秒）",
+      "item.kaleidoscope_snack.potato_chunks.description_0": "饥饿值 +2 | 饱和度 +0.4",
+      "item.kaleidoscope_snack.potato_chunks.description_1": "生食：20%概率中毒 I（4秒）和反胃（6秒）",
+      "effect.kaleidoscope_snack.oily": "油汪汪"
     }
   },
   "metadata": {
     "files": [
+      "src/main/java/kaleidoscopesnack/init/KaleidoscopeSnackModMobEffects.java",
       "src/main/java/kaleidoscopesnack/init/KaleidoscopeSnackModItems.java",
-      "src/main/resources/META-INF/neoforge.mods.toml",
-      "src/main/java/kaleidoscopesnack/init/KaleidoscopeSnackModTabs.java",
+      "src/main/java/kaleidoscopesnack/KaleidoscopeSnackMod.java",
       "src/main/resources/pack.mcmeta",
-      "src/main/java/kaleidoscopesnack/KaleidoscopeSnackMod.java"
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/kaleidoscopesnack/init/KaleidoscopeSnackModTabs.java"
     ]
   },
   "foldersRoot": {

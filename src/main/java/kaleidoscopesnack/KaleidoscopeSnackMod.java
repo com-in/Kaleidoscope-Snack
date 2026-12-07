@@ -19,6 +19,7 @@ import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.FriendlyByteBuf;
 
 import kaleidoscopesnack.init.KaleidoscopeSnackModTabs;
+import kaleidoscopesnack.init.KaleidoscopeSnackModMobEffects;
 import kaleidoscopesnack.init.KaleidoscopeSnackModItems;
 
 import java.util.concurrent.ConcurrentLinkedQueue;
@@ -43,6 +44,7 @@ public class KaleidoscopeSnackMod {
 		modEventBus.addListener(this::registerNetworking);
 		KaleidoscopeSnackModItems.REGISTRY.register(modEventBus);
 		KaleidoscopeSnackModTabs.REGISTRY.register(modEventBus);
+		KaleidoscopeSnackModMobEffects.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
 		// End of user code block mod init
 	}

@@ -18,6 +18,7 @@ build/
 run/
 logs/
 *.log
+__pycache__/
 
 # Local archives / backups (texture originals, snapshots).
 # Remove this line if you want the archive folders committed.

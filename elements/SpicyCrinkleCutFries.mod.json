@@ -30,7 +30,10 @@
     "damageVsEntity": 4.0,
     "attackSpeed": 1.2,
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "Hunger +6 | Saturation +6",
+        "On eaten: Warmth (45s); Oily I (20s, -10% movement speed)"
+      ]
     },
     "glowCondition": {
       "fixedValue": false
@@ -46,11 +49,11 @@
     "projectile": "Arrow",
     "projectileDisableAmmoCheck": false,
     "isFood": true,
-    "nutritionalValue": 8,
-    "saturation": 0.6,
+    "nutritionalValue": 6,
+    "saturation": 0.5,
     "eatResultItem": "Items.BOWL",
     "isMeat": false,
-    "isAlwaysEdible": true,
+    "isAlwaysEdible": false,
     "animation": "eat",
     "isMusicDisc": false,
     "musicDiscMusic": "",
@@ -58,6 +61,7 @@
     "musicDiscLengthInTicks": 100,
     "musicDiscAnalogOutput": 0,
     "providedBannerPatterns": [],
-    "attributeModifiers": []
+    "attributeModifiers": [],
+    "onFinishUsingItem": "SpicyPotatoMeal"
   }
 }

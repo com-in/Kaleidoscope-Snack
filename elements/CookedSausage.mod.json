@@ -30,7 +30,10 @@
     "damageVsEntity": 4.0,
     "attackSpeed": 1.2,
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "Hunger +6 | Saturation +7.2",
+        "On eaten: Vigor (45s, sprinting does not consume hunger)"
+      ]
     },
     "glowCondition": {
       "fixedValue": false
@@ -49,8 +52,8 @@
     "nutritionalValue": 6,
     "saturation": 0.6,
     "eatResultItem": "Items.STICK",
-    "isMeat": false,
-    "isAlwaysEdible": true,
+    "isMeat": true,
+    "isAlwaysEdible": false,
     "animation": "eat",
     "isMusicDisc": false,
     "musicDiscMusic": "",
@@ -58,6 +61,7 @@
     "musicDiscLengthInTicks": 100,
     "musicDiscAnalogOutput": 0,
     "providedBannerPatterns": [],
-    "attributeModifiers": []
+    "attributeModifiers": [],
+    "onFinishUsingItem": "SausageMeal"
   }
 }

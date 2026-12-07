@@ -30,7 +30,10 @@
     "damageVsEntity": 4.0,
     "attackSpeed": 1.2,
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "Hunger +7 | Saturation +8.4",
+        "On eaten: Satiated Shield (30s, damage consumes hunger first)"
+      ]
     },
     "glowCondition": {
       "fixedValue": false
@@ -46,11 +49,11 @@
     "projectile": "Arrow",
     "projectileDisableAmmoCheck": false,
     "isFood": true,
-    "nutritionalValue": 6,
-    "saturation": 0.4,
+    "nutritionalValue": 7,
+    "saturation": 0.6,
     "eatResultItem": "Items.BOWL",
     "isMeat": false,
-    "isAlwaysEdible": true,
+    "isAlwaysEdible": false,
     "animation": "eat",
     "isMusicDisc": false,
     "musicDiscMusic": "",
@@ -58,6 +61,7 @@
     "musicDiscLengthInTicks": 100,
     "musicDiscAnalogOutput": 0,
     "providedBannerPatterns": [],
-    "attributeModifiers": []
+    "attributeModifiers": [],
+    "onFinishUsingItem": "NoodlesMeal"
   }
 }
